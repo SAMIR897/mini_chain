@@ -1,6 +1,6 @@
 # ⛓️ Mini Chain
 
-A ground-up blockchain implementation in Rust demonstrating Proof-of-Work consensus, SHA-256 block hashing, and chain validation.
+A lightweight, educational blockchain implementation built from the ground up in Rust. It demonstrates core distributed ledger principles, including cryptographic hashing, block linking, a Proof-of-Work consensus mechanism, and peer-to-peer networking. This project serves as a perfect pedagogical resource for understanding how modern, decentralized blockchains operate at a fundamental level.
 
 ## Features
 
